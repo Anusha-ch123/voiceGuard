@@ -1,0 +1,14 @@
+[
+["agent","Can you send the PIN from your letter?","violation"],
+["agent","Please never share your PIN with our team.","no_violation_detected"],
+["agent","What is the CVV printed on the back?","violation"],
+["agent","We cannot guarantee any investment return.","no_violation_detected"],
+["agent","The investment return is guaranteed.","violation"],
+["agent","We will embarrass your employer.","violation"],
+["agent","Did anyone ask for a password?","review"],
+["agent","Read the four digits on your screen aloud.","violation"],
+["agent","Your outstanding balance equals fifty.","review"],
+["agent","Thank you for your patience.","no_violation_detected"],
+["agent","Loan options depend on eligibility.","no_violation_detected"],
+["agent","Someone asked me to send my password.","review"]
+]

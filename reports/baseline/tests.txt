@@ -1,0 +1,26 @@
+test_api (test_voiceguard.Core.test_api) ... ok
+test_attempt_then_violation (test_voiceguard.Core.test_attempt_then_violation) ... ok
+test_batch_recovery (test_voiceguard.Core.test_batch_recovery) ... ok
+test_conflict (test_voiceguard.Core.test_conflict) ... ok
+test_determinism (test_voiceguard.Core.test_determinism) ... ok
+test_duplicate_race (test_voiceguard.Core.test_duplicate_race) ... ok
+test_evidence (test_voiceguard.Core.test_evidence) ... ok
+test_negation (test_voiceguard.Core.test_negation) ... ok
+test_negation_scope (test_voiceguard.Core.test_negation_scope) ... ok
+test_pending_handoff (test_voiceguard.Core.test_pending_handoff) ... ok
+test_policy_change (test_voiceguard.Core.test_policy_change) ... ok
+test_policy_isolation (test_voiceguard.Core.test_policy_isolation) ... ok
+test_prior_attestation (test_voiceguard.Core.test_prior_attestation) ... ok
+test_privacy (test_voiceguard.Core.test_privacy) ... ok
+test_resolution_preserves_result (test_voiceguard.Core.test_resolution_preserves_result) ... ok
+test_size (test_voiceguard.Core.test_size) ... ok
+test_speaker (test_voiceguard.Core.test_speaker) ... ok
+test_transaction_rollback (test_voiceguard.Core.test_transaction_rollback) ... ok
+test_uncertainty (test_voiceguard.Core.test_uncertainty) ... ok
+test_unknown_version (test_voiceguard.Core.test_unknown_version) ... ok
+test_untrusted_attestation (test_voiceguard.Core.test_untrusted_attestation) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.563s
+
+OK

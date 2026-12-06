@@ -1,0 +1,139 @@
+{
+  "utc": "2026-12-05T14:25:01.646741+00:00",
+  "tests": 34,
+  "rows": [
+    {
+      "id": "001",
+      "property": "audit retains every match; review resolution cannot rewrite findings",
+      "test": "test_resolution_preserves_result",
+      "limitation": "no model adapter",
+      "status": "passed"
+    },
+    {
+      "id": "002",
+      "property": "Store.submit serializes lookup and insert under unique composite key",
+      "test": "test_duplicate_race, test_conflict",
+      "limitation": "changed body must use new ID",
+      "status": "passed"
+    },
+    {
+      "id": "003",
+      "property": "add() constructs evidence from a policy and existing turn index",
+      "test": "test_evidence",
+      "limitation": "evidence describes the match; retrieve original from source system",
+      "status": "passed"
+    },
+    {
+      "id": "004",
+      "property": "critical finding creates review in same SQLite transaction",
+      "test": "test_transaction_rollback",
+      "limitation": "acceptance occurs at commit",
+      "status": "passed"
+    },
+    {
+      "id": "005",
+      "property": "low ASR confidence, incomplete agent side, uncertain intent produce review",
+      "test": "test_uncertainty, test_untrusted_attestation",
+      "limitation": "unseen semantics may escape recognition",
+      "status": "passed"
+    },
+    {
+      "id": "006",
+      "property": "output allowlist excludes transcript and original call identifier",
+      "test": "test_privacy",
+      "limitation": "input source and hashed identifiers still require protection",
+      "status": "passed"
+    },
+    {
+      "id": "007",
+      "property": "each result embeds policy version, full configuration digest and detector version",
+      "test": "test_policy_change, test_unknown_version",
+      "limitation": "developers must increment detector version after behavior changes",
+      "status": "passed"
+    },
+    {
+      "id": "008",
+      "property": "synchronous API acknowledges after commit; caller can replay after lost reply",
+      "test": "test_duplicate_race, test_transaction_rollback",
+      "limitation": "caller owns pre-commit retry",
+      "status": "passed"
+    },
+    {
+      "id": "009",
+      "property": "core uses ordered turns, immutable input semantics, no random or remote inference",
+      "test": "test_determinism",
+      "limitation": "assumes same runtime and policy bytes after canonicalization",
+      "status": "passed"
+    },
+    {
+      "id": "010",
+      "property": "byte/turn/text limits, capped workers, processing chunks and list pages",
+      "test": "test_size, test_batch_recovery",
+      "limitation": "kernel accept backlog and benchmark latency array are separate",
+      "status": "passed"
+    },
+    {
+      "id": "011",
+      "property": "detectors check role before matching",
+      "test": "test_speaker, test_attempt_then_violation",
+      "limitation": "speaker attribution comes from upstream",
+      "status": "passed"
+    },
+    {
+      "id": "012",
+      "property": "data cannot load new definitions or call tools",
+      "test": "test_policy_isolation",
+      "limitation": "local policy editor is trusted",
+      "status": "passed"
+    },
+    {
+      "id": "013",
+      "property": "failure rolls back both review and audit, database errors map to retryable HTTP 503",
+      "test": "test_transaction_rollback",
+      "limitation": "no durable record for unaccepted work",
+      "status": "passed"
+    },
+    {
+      "id": "014",
+      "property": "concurrent identical requests yield one logical audit",
+      "test": "test_duplicate_race",
+      "limitation": "one host, SQLite locking",
+      "status": "passed"
+    },
+    {
+      "id": "015",
+      "property": "reviews reference committed audit IDs; resolution retains audit and timestamp",
+      "test": "test_resolution_preserves_result",
+      "limitation": "reviewer identity is outside single-user prototype",
+      "status": "passed"
+    },
+    {
+      "id": "016",
+      "property": "atomic conditional transition appends a reason-coded event without changing machine findings",
+      "test": "test_decision_trail",
+      "limitation": "local operator identity is implicit",
+      "status": "passed"
+    },
+    {
+      "id": "017",
+      "property": "pending synthetic work is bounded, stop drains submitted items and failure is counted",
+      "test": "test_simulation_stop_and_bounds, test_simulation_and_failure",
+      "limitation": "job progress lives in memory; committed calls survive restart",
+      "status": "passed"
+    },
+    {
+      "id": "018",
+      "property": "an overloaded HTTP pool rejects additional work before accepting a call",
+      "test": "test_admission_saturation",
+      "limitation": "OS listen backlog precedes application admission",
+      "status": "passed"
+    },
+    {
+      "id": "019",
+      "property": "competing payloads using one identity cannot both become distinct successful audits under one version",
+      "test": "test_simultaneous_conflict",
+      "limitation": "producer must choose a new ID for a genuine new call",
+      "status": "passed"
+    }
+  ]
+}

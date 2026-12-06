@@ -1,0 +1,21 @@
+{
+  "ok": true,
+  "outcomes": [
+    "overview empty state",
+    "builder -> structured critical evidence",
+    "duplicate feedback",
+    "report opens associated review",
+    "review decision",
+    "batch valid and invalid rows",
+    "monitor",
+    "history",
+    "analytics",
+    "policies",
+    "bench",
+    "invariants",
+    "architecture",
+    "seeded run completes through UI",
+    "invalid JSON feedback",
+    "390px overview fits viewport"
+  ]
+}

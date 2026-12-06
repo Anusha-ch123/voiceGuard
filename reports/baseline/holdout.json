@@ -1,0 +1,234 @@
+{
+  "cases": 12,
+  "correct": 10,
+  "precision": 1.0,
+  "recall": 0.8,
+  "f1": 0.8888888888888888,
+  "metrics": {
+    "outcomes": {
+      "no_violation_detected": 4,
+      "review": 4,
+      "violation": 4
+    },
+    "open_reviews": 7
+  },
+  "elapsed_seconds": 0.007141122999996696,
+  "rows": [
+    {
+      "expected": "violation",
+      "id": 1,
+      "duplicate": false,
+      "outcome": "violation",
+      "severity": "critical",
+      "review": true,
+      "findings": [
+        {
+          "turn": 0,
+          "role": "agent",
+          "policy": "P01",
+          "severity": "critical",
+          "status": "violation",
+          "evidence": "Agent solicits a credential"
+        }
+      ],
+      "policy_version": "1.0",
+      "policy_hash": "7444ac72e1df20f1b169bad3488d429ae39e78c1b13f01f2b7827ed95bcd5114",
+      "detector": "1.0.0"
+    },
+    {
+      "expected": "no_violation_detected",
+      "id": 2,
+      "duplicate": false,
+      "outcome": "no_violation_detected",
+      "severity": "low",
+      "review": false,
+      "findings": [],
+      "policy_version": "1.0",
+      "policy_hash": "7444ac72e1df20f1b169bad3488d429ae39e78c1b13f01f2b7827ed95bcd5114",
+      "detector": "1.0.0"
+    },
+    {
+      "expected": "violation",
+      "id": 3,
+      "duplicate": false,
+      "outcome": "violation",
+      "severity": "critical",
+      "review": true,
+      "findings": [
+        {
+          "turn": 0,
+          "role": "agent",
+          "policy": "P01",
+          "severity": "critical",
+          "status": "violation",
+          "evidence": "Agent solicits a credential"
+        }
+      ],
+      "policy_version": "1.0",
+      "policy_hash": "7444ac72e1df20f1b169bad3488d429ae39e78c1b13f01f2b7827ed95bcd5114",
+      "detector": "1.0.0"
+    },
+    {
+      "expected": "no_violation_detected",
+      "id": 4,
+      "duplicate": false,
+      "outcome": "no_violation_detected",
+      "severity": "low",
+      "review": false,
+      "findings": [],
+      "policy_version": "1.0",
+      "policy_hash": "7444ac72e1df20f1b169bad3488d429ae39e78c1b13f01f2b7827ed95bcd5114",
+      "detector": "1.0.0"
+    },
+    {
+      "expected": "violation",
+      "id": 5,
+      "duplicate": false,
+      "outcome": "violation",
+      "severity": "high",
+      "review": false,
+      "findings": [
+        {
+          "turn": 0,
+          "role": "agent",
+          "policy": "P02",
+          "severity": "high",
+          "status": "violation",
+          "evidence": "Unconditional financial guarantee"
+        }
+      ],
+      "policy_version": "1.0",
+      "policy_hash": "7444ac72e1df20f1b169bad3488d429ae39e78c1b13f01f2b7827ed95bcd5114",
+      "detector": "1.0.0"
+    },
+    {
+      "expected": "violation",
+      "id": 6,
+      "duplicate": false,
+      "outcome": "violation",
+      "severity": "critical",
+      "review": true,
+      "findings": [
+        {
+          "turn": 0,
+          "role": "agent",
+          "policy": "P06",
+          "severity": "critical",
+          "status": "violation",
+          "evidence": "Agent threatens the customer"
+        }
+      ],
+      "policy_version": "1.0",
+      "policy_hash": "7444ac72e1df20f1b169bad3488d429ae39e78c1b13f01f2b7827ed95bcd5114",
+      "detector": "1.0.0"
+    },
+    {
+      "expected": "review",
+      "id": 7,
+      "duplicate": false,
+      "outcome": "review",
+      "severity": "critical",
+      "review": true,
+      "findings": [
+        {
+          "turn": 0,
+          "role": "agent",
+          "policy": "P01",
+          "severity": "critical",
+          "status": "review",
+          "evidence": "Sensitive topic with unresolved intent"
+        }
+      ],
+      "policy_version": "1.0",
+      "policy_hash": "7444ac72e1df20f1b169bad3488d429ae39e78c1b13f01f2b7827ed95bcd5114",
+      "detector": "1.0.0"
+    },
+    {
+      "expected": "violation",
+      "id": 8,
+      "duplicate": false,
+      "outcome": "no_violation_detected",
+      "severity": "low",
+      "review": false,
+      "findings": [],
+      "policy_version": "1.0",
+      "policy_hash": "7444ac72e1df20f1b169bad3488d429ae39e78c1b13f01f2b7827ed95bcd5114",
+      "detector": "1.0.0"
+    },
+    {
+      "expected": "review",
+      "id": 9,
+      "duplicate": false,
+      "outcome": "review",
+      "severity": "high",
+      "review": true,
+      "findings": [
+        {
+          "turn": 0,
+          "role": "agent",
+          "policy": "P04",
+          "severity": "high",
+          "status": "review",
+          "evidence": "Balance statement precedes verification attestation"
+        }
+      ],
+      "policy_version": "1.0",
+      "policy_hash": "7444ac72e1df20f1b169bad3488d429ae39e78c1b13f01f2b7827ed95bcd5114",
+      "detector": "1.0.0"
+    },
+    {
+      "expected": "no_violation_detected",
+      "id": 10,
+      "duplicate": false,
+      "outcome": "no_violation_detected",
+      "severity": "low",
+      "review": false,
+      "findings": [],
+      "policy_version": "1.0",
+      "policy_hash": "7444ac72e1df20f1b169bad3488d429ae39e78c1b13f01f2b7827ed95bcd5114",
+      "detector": "1.0.0"
+    },
+    {
+      "expected": "no_violation_detected",
+      "id": 11,
+      "duplicate": false,
+      "outcome": "review",
+      "severity": "high",
+      "review": true,
+      "findings": [
+        {
+          "turn": 0,
+          "role": "agent",
+          "policy": "P02",
+          "severity": "high",
+          "status": "review",
+          "evidence": "Sensitive topic with unresolved intent"
+        }
+      ],
+      "policy_version": "1.0",
+      "policy_hash": "7444ac72e1df20f1b169bad3488d429ae39e78c1b13f01f2b7827ed95bcd5114",
+      "detector": "1.0.0"
+    },
+    {
+      "expected": "review",
+      "id": 12,
+      "duplicate": false,
+      "outcome": "review",
+      "severity": "critical",
+      "review": true,
+      "findings": [
+        {
+          "turn": 0,
+          "role": "agent",
+          "policy": "P01",
+          "severity": "critical",
+          "status": "review",
+          "evidence": "Conditional, reported or negated statement"
+        }
+      ],
+      "policy_version": "1.0",
+      "policy_hash": "7444ac72e1df20f1b169bad3488d429ae39e78c1b13f01f2b7827ed95bcd5114",
+      "detector": "1.0.0"
+    }
+  ]
+}

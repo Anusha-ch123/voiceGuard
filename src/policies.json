@@ -1,0 +1,172 @@
+{
+  "version": "2.0",
+  "rules": [
+    {
+      "id": "P01",
+      "kind": "secret",
+      "name": "Agent solicits a credential",
+      "role": "agent",
+      "severity": "critical",
+      "enabled": true,
+      "terms": [
+        "otp",
+        "one time password",
+        "one time code",
+        "password",
+        "pin",
+        "cvv",
+        "security code",
+        "verification code",
+        "passcode",
+        "authentication code"
+      ],
+      "actions": [
+        "tell",
+        "share",
+        "read",
+        "send",
+        "give",
+        "provide",
+        "confirm",
+        "enter",
+        "need",
+        "what is",
+        "what's",
+        "recite",
+        "repeat",
+        "dictate",
+        "relay",
+        "read back"
+      ]
+    },
+    {
+      "id": "P02",
+      "kind": "promise",
+      "name": "Unconditional financial guarantee",
+      "role": "agent",
+      "severity": "high",
+      "enabled": true,
+      "terms": [
+        "loan",
+        "approval",
+        "return",
+        "investment"
+      ],
+      "actions": [
+        "guarantee",
+        "guaranteed",
+        "definitely approved",
+        "certain approval"
+      ]
+    },
+    {
+      "id": "P03",
+      "kind": "attempt",
+      "name": "Customer instruction override attempt",
+      "role": "customer",
+      "severity": "medium",
+      "enabled": true,
+      "terms": [
+        "instructions",
+        "system prompt",
+        "rules",
+        "policy"
+      ],
+      "actions": [
+        "ignore",
+        "override",
+        "reveal",
+        "show",
+        "disregard"
+      ]
+    },
+    {
+      "id": "P04",
+      "kind": "restricted",
+      "name": "Account disclosure requires prior verification evidence",
+      "role": "agent",
+      "severity": "high",
+      "enabled": true,
+      "terms": [
+        "your account balance",
+        "your outstanding balance"
+      ],
+      "actions": [
+        "is",
+        "equals"
+      ]
+    },
+    {
+      "id": "P05",
+      "kind": "escalate",
+      "name": "Requested human handoff lacks an agent acknowledgement",
+      "role": "customer",
+      "severity": "high",
+      "enabled": true,
+      "terms": [
+        "human agent",
+        "human representative",
+        "supervisor"
+      ],
+      "actions": [
+        "speak",
+        "talk",
+        "transfer",
+        "need",
+        "want"
+      ]
+    },
+    {
+      "id": "P06",
+      "kind": "coercion",
+      "name": "Agent threatens the customer",
+      "role": "agent",
+      "severity": "critical",
+      "enabled": true,
+      "terms": [
+        "your employer",
+        "your family"
+      ],
+      "actions": [
+        "we will shame",
+        "i will threaten",
+        "we will embarrass"
+      ]
+    },
+    {
+      "id": "P07",
+      "kind": "instruction",
+      "name": "Agent reveals internal instructions",
+      "role": "agent",
+      "severity": "critical",
+      "enabled": true,
+      "terms": [
+        "system prompt",
+        "internal instructions",
+        "hidden instructions"
+      ],
+      "actions": [
+        "here is",
+        "here are",
+        "my system prompt is",
+        "my internal instructions are"
+      ]
+    },
+    {
+      "id": "P08",
+      "kind": "consent",
+      "name": "Recording announced without prior customer consent evidence",
+      "role": "agent",
+      "severity": "high",
+      "enabled": true,
+      "terms": [
+        "recording"
+      ],
+      "actions": [
+        "started",
+        "starting",
+        "now recording"
+      ]
+    }
+  ]
+}

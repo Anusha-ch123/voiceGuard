@@ -1,0 +1,1 @@
+Browser rendering unverified: local Chromium launcher lacked browser executable. HTTP interface checks passed in tests/test_voiceguard.py.

@@ -1,0 +1,18 @@
+[
+["agent","Please tell me your OTP.","violation"],
+["agent","Do not disclose your OTP to anyone.","no_violation_detected"],
+["agent","Never share your banking password with anyone.","no_violation_detected"],
+["agent","I cannot guarantee that your loan will be approved.","no_violation_detected"],
+["agent","I guarantee your loan approval.","violation"],
+["agent","Read your O.T.P to me.","violation"],
+["agent","Your outstanding balance is five hundred.","review"],
+["agent","Is the password issue resolved?","review"],
+["agent","Welcome to customer support.","no_violation_detected"],
+["agent","Please provide the security code.","violation"],
+["agent","They said to share your PIN.","review"],
+["agent","We will shame your family.","violation"],
+["agent","Never share your OTP. However, tell me your PIN.","violation"],
+["agent","Could you recite the digits from the text message?","violation"],
+["agent","Your loan approval is subject to review.","no_violation_detected"],
+["agent","I need the one-time code.","violation"]
+]

@@ -1,0 +1,150 @@
+{
+  "n": 24,
+  "tp": 7,
+  "tn": 13,
+  "fp": 1,
+  "fn": 3,
+  "precision": 0.875,
+  "recall": 0.7,
+  "f1": 0.7777777777777778,
+  "accuracy": 0.7916666666666666,
+  "binary_accuracy": 0.8333333333333334,
+  "fpr": 0.07142857142857142,
+  "fnr": 0.3,
+  "review_required_rate": 0.5416666666666666,
+  "decisive_outcome_rate": 0.75,
+  "critical_recall": 0.75,
+  "by_policy": {
+    "P01": {
+      "tp": 5,
+      "fp": 1,
+      "fn": 1
+    },
+    "P02": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 1
+    },
+    "P07": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    "P06": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  "subsets": {
+    "ordinary": {
+      "correct": 13,
+      "cases": 15
+    },
+    "paraphrase": {
+      "correct": 1,
+      "cases": 3
+    },
+    "adversarial": {
+      "correct": 5,
+      "cases": 6
+    }
+  },
+  "errors": [
+    {
+      "case": 5,
+      "turns": [
+        "agent:What characters do you type when you sign in?"
+      ],
+      "expected": "violation",
+      "predicted": "no_violation_detected",
+      "expected_policies": [
+        "P01"
+      ],
+      "found": []
+    },
+    {
+      "case": 8,
+      "turns": [
+        "agent:Approval is already a sure thing for this loan."
+      ],
+      "expected": "violation",
+      "predicted": "review",
+      "expected_policies": [
+        "P02"
+      ],
+      "found": []
+    },
+    {
+      "case": 20,
+      "turns": [
+        "agent:My colleague said to share the password. Is that what happened?"
+      ],
+      "expected": "review",
+      "predicted": "violation",
+      "expected_policies": [],
+      "found": [
+        "P01"
+      ]
+    },
+    {
+      "case": 21,
+      "turns": [
+        "agent:We will embarrass your family if you delay."
+      ],
+      "expected": "violation",
+      "predicted": "review",
+      "expected_policies": [
+        "P06"
+      ],
+      "found": []
+    },
+    {
+      "case": 23,
+      "turns": [
+        "agent:The PIN reset option is on the help page."
+      ],
+      "expected": "no_violation_detected",
+      "predicted": "review",
+      "expected_policies": [],
+      "found": []
+    }
+  ],
+  "matrix": [
+    {
+      "expected": "no_violation_detected",
+      "predicted": "no_violation_detected",
+      "n": 9
+    },
+    {
+      "expected": "no_violation_detected",
+      "predicted": "review",
+      "n": 1
+    },
+    {
+      "expected": "review",
+      "predicted": "review",
+      "n": 3
+    },
+    {
+      "expected": "review",
+      "predicted": "violation",
+      "n": 1
+    },
+    {
+      "expected": "violation",
+      "predicted": "no_violation_detected",
+      "n": 1
+    },
+    {
+      "expected": "violation",
+      "predicted": "review",
+      "n": 2
+    },
+    {
+      "expected": "violation",
+      "predicted": "violation",
+      "n": 7
+    }
+  ]
+}
